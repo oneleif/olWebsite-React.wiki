@@ -7,9 +7,17 @@ See the following repository as an example: https://github.com/linkedin/swift-st
 
 
 # Tools (see olwebsite-app/package.json)
-* React modules: React-router, react-dom, react-router-dom, react-icons
+* React modules: 
+    * React-router, react-router-dom
+       * https://reacttraining.com/react-router/web/guides/quick-start
+    * react-icons
+       * https://react-icons.netlify.com/#/
 * CSS Preprocessor: Sass
+    * https://sass-lang.com/
 * Linting: Es-lint, prettier
+    * https://eslint.org/
 * Husky
+    * https://github.com/typicode/husky
 * Continuous Integration: Circle CI
+    * https://circleci.com/
 * Icons:  FontAwesome
