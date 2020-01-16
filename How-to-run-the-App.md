@@ -5,7 +5,7 @@ If you do not have the code on your machine, please look at the git tutorials on
 ## Install Node
 On Linux/mac, you will want to use a package manager. For an example, see this guide: https://nodejs.org/en/download/package-manager/
 
-On Windows,you will want to use the installer, see this guide: https://www.liquidweb.com/kb/install-react-js-windows/
+On Windows, you will want to use the installer, see this guide: https://www.liquidweb.com/kb/install-react-js-windows/
 
 Check that you installed node correctly by checking that npm version shows up: `npm -v`
 
