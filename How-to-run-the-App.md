@@ -1,4 +1,6 @@
-To run the React app you will need NodeJS.
+This guide is to show new developers how to run the React front end application
+
+If you do not have the code on your machine, please look at the git tutorials on the [olWebsite](https://github.com/oneleif/olWebsite/wiki/How-to-contribute-to-open-source)repo.
 
 ## Install Node
 On Linux/mac, you will want to use a package manager. For an example, see this guide: https://nodejs.org/en/download/package-manager/
