@@ -10,6 +10,7 @@
 * [Git Standards](https://github.com/oneleif/olWebsite-React/wiki/Git-Standards)
 * [JavaScript Function Documentation](https://github.com/oneleif/olWebsite-React/wiki/JavaScript-Function-Documentation)
 * [Naming Conventions (HTML CSS JS)](https://github.com/oneleif/olWebsite-React/wiki/Naming-Conventions-(HTML-CSS-JS))
-* [React file format](https://github.com/oneleif/olWebsite-React/wiki/React-file-format)
-* [React testing guidelines](https://github.com/oneleif/olWebsite-React/wiki/React-testing-guidelines)
+* [React File Format](https://github.com/oneleif/olWebsite-React/wiki/React-file-format)
+* [React Testing Guidelines](https://github.com/oneleif/olWebsite-React/wiki/React-testing-guidelines)
+* [React Function Styling](https://github.com/oneleif/olWebsite-React/wiki/React-Function-Styling)
 
