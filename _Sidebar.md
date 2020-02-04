@@ -1,0 +1,15 @@
+[Home](https://github.com/oneleif/olWebsite-React/wiki)
+
+# Project Info
+* [How to run the App](https://github.com/oneleif/olWebsite-React/wiki/How-to-run-the-App)
+
+# Project Style Guide
+* [Code Block Styling](https://github.com/oneleif/olWebsite-React/wiki/Code-Block-Styling)
+* [Code Documentation Block](https://github.com/oneleif/olWebsite-React/wiki/Code-Documentation-Block)
+* [Component Standards](https://github.com/oneleif/olWebsite-React/wiki/Component-Standards)
+* [Git Standards](https://github.com/oneleif/olWebsite-React/wiki/Git-Standards)
+* [JavaScript Function Documentation](https://github.com/oneleif/olWebsite-React/wiki/JavaScript-Function-Documentation)
+* [Naming Conventions (HTML CSS JS)](https://github.com/oneleif/olWebsite-React/wiki/Naming-Conventions-(HTML-CSS-JS))
+* [React file format](https://github.com/oneleif/olWebsite-React/wiki/React-file-format)
+* [React testing guidelines](https://github.com/oneleif/olWebsite-React/wiki/React-testing-guidelines)
+
