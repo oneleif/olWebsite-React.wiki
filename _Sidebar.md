@@ -13,4 +13,5 @@
 * [React File Format](https://github.com/oneleif/olWebsite-React/wiki/React-file-format)
 * [React Testing Guidelines](https://github.com/oneleif/olWebsite-React/wiki/React-testing-guidelines)
 * [React Function Styling](https://github.com/oneleif/olWebsite-React/wiki/React-Function-Styling)
+* [File Naming Conventions](https://github.com/oneleif/olWebsite-React/wiki/File-Naming-Conventions)
 
