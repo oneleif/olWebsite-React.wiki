@@ -10,9 +10,9 @@ On Windows, you will want to use the installer, see this guide: https://www.liqu
 Check that you installed node correctly by checking that npm version shows up: `npm -v`
 
 ## Add node packages
-To use node (command: npm) you will want to install the correct packages. To do this, simply navigate to the `olwebsite-app` folder and run the following command: `npm install`
+To use node (command: npm) you will want to install the correct packages. To do this, simply run the following command: `npm install`
 
 ## Run the application
-Make sure you are inside of the `olwebsite-app` folder and run the following command: `npm start`
+run the following command: `npm start`
 
 Now, open your favorite browser (Chrome, Firefox, etc) and go to the following URL: `localhost:3000`
