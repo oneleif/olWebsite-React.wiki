@@ -9,6 +9,14 @@ In the long term, we would like to see oneleif grow in amount of members as well
 
 We believe to garner public support, our projects should be public. We do this by using tools that are free and open source. For communication we like to use Discord because of the bots available and the text/voice communication. For working as a team we like project management and version control tools like: Trello, Figma, and GitHub.
 
+## We cater to multiple levels:
+- primary education students (middle/high school) that are interested in tech and need some guidance on what to learn, as well as get questions answered
+- secondary education students (those going for a certification or degree) that have some experience but need to learn how professionals work in teams, and get some project-based experience
+- professionals in the field that are interested in working on open source projects. Also those that have their own project and would like to get a team to help them.
+- professionals in a different field (like IT Recruiters) that want to change careers and would like to learn on their own and not have to get another degree
+- non-profits/companies looking to get into open source work and need guidance
+- universities/colleges that would like a program to assist their students
+
 ## Other ideas:
 - talk about the use of meetups to get a local community available to each member and how we can support them in their pursuit of starting a meetup 
 - talk about how we have open source guidelines for setting up a github project and how to manage the team, find members, and soon to have a design system with documentation on how everything works
