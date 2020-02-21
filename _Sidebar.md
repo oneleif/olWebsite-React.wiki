@@ -5,6 +5,7 @@
 * [Website Roadmap](https://github.com/oneleif/olWebsite/wiki/olWebsite-Roadmap)
 * [Website MVP](https://github.com/oneleif/olWebsite/wiki/oneleif-website-MVP)
 * [Website Ideas/Brainstorming](https://github.com/oneleif/olWebsite/wiki/Website-Ideas-Brainstorming)
+* [oneleif vision copy](https://github.com/oneleif/olWebsite-React/wiki/oneleif-vision)
 
 # Project Style Guide
 * [Code Block Styling](https://github.com/oneleif/olWebsite-React/wiki/Code-Block-Styling)
