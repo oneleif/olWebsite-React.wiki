@@ -16,6 +16,7 @@ We believe to garner public support, our projects should be public. We do this b
 - professionals in a different field (like IT Recruiters) that want to change careers and would like to learn on their own and not have to get another degree
 - non-profits/companies looking to get into open source work and need guidance
 - universities/colleges that would like a program to assist their students
+- a place for recruiters to find potential hiring candidates. The recruiters are nice to have in the community so people can ask questions about their resume and experience necessary to land a job.
 
 ## Other ideas:
 - talk about the use of meetups to get a local community available to each member and how we can support them in their pursuit of starting a meetup 
