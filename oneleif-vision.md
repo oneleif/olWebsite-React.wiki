@@ -1,0 +1,1 @@
+The goal of this page is to get a concise description of the organization for use on the website
