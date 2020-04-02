@@ -1,7 +1,9 @@
-Welcome to the olWebsite-React wiki!
+Welcome to the oneleif Website Front end Wiki!
 
 
-In this wiki is the standards for developing the React front end. To request a change, edit one of the wiki pages in markdown and then request the change through a Pull Request. 
+In this wiki is information about how to contribute, the standards for developing the React front end, and information about current or upcoming features.
+
+// To request a change, edit one of the wiki pages in markdown and then request the change through a Pull Request. 
 
 See the following repository as an example: https://github.com/linkedin/swift-style-guide
 
