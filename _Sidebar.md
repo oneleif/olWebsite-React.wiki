@@ -1,4 +1,4 @@
-[Home](https://github.com/oneleif/olWebsite-React/wiki)
+**[Home](https://github.com/oneleif/olWebsite-React/wiki)**
 
 # Project Info
 * [Standing up the Application](https://github.com/oneleif/olWebsite-React/wiki/Standing-up-the-oneleif-Website-Application)
