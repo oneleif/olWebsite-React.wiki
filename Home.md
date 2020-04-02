@@ -23,7 +23,7 @@ Even if you've never touched any front end code there should be some issues that
 
 After you've gotten a handle (our at least an idea) on CSS, you should check out [Sass](https://sass-lang.com/), a CSS preprocessor. It's the styling tool we use for our front end.
 
-**First step** for starting any project should be standing the oneleif website front end for the first time. Follow this link to get the project stood up. 
+**First step** for starting any project should be standing the oneleif website front end for the first time. Follow [this link](https://github.com/oneleif/olWebsite-React/wiki/How-to-run-the-App) to get the project stood up. 
 
 #### Experienced Devs
 
