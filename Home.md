@@ -6,13 +6,9 @@ If you have any questions feel free to email us at: oneleifdev@gmail.com or thro
 
 [![](https://img.shields.io/badge/oneleif-Discord-7284be.svg)](https://discord.gg/tv9UdJK)
 
-// To request a change, edit one of the wiki pages in markdown and then request the change through a Pull Request. 
-
-// See the following repository as an example: https://github.com/linkedin/swift-style-guide
 
 ## How to Contribute
 
-### Developers
 Currently we are working on version 1.0.0 (MVP) of our oneleif website. You can find open issues on our [current project board](https://github.com/oneleif/olWebsite-React/projects/1). Issues created for version 1.0.0 specifically will be labeled "v1". If an issue is in the **To do** column then it is ready for work.
 
 #### Beginners
