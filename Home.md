@@ -6,6 +6,18 @@ If you have any questions feel free to email us at: oneleifdev@gmail.com or thro
 
 [![](https://img.shields.io/badge/oneleif-Discord-7284be.svg)](https://discord.gg/tv9UdJK)
 
+***	
+
+## Table of Contents	
+* [How to Contribute](#how-to-contribute)	
+  * [Beginners](#beginners)	
+  * [Experienced Devs](#experienced-devs)	
+* [Road Map](#road-map)	
+* [Backend Wiki](#backend-wiki)	
+* [Collaboration Docs](#collaboration-docs)	
+* [Meetings](#meetings)	
+
+***
 
 ## How to Contribute
 
