@@ -1,5 +1,9 @@
 This is a consolidation of the information you'll need when contributing the open source oneleif website.
 
+***
+
+# Standards/Guidelines
+
 As a front end open source team we got together and discussed the desired guidelines for how our code should look and how we should be implementing our code.  
 
 ## Front end Code Standards/Guidelines
