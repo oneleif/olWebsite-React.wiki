@@ -11,7 +11,7 @@ If you have any questions feel free to email us at: oneleifdev@gmail.com or thro
 
 Currently we are working on version 1.0.0 (MVP) of our oneleif website. You can find open issues on our [current project board](https://github.com/oneleif/olWebsite-React/projects/1). Issues created for version 1.0.0 specifically will be labeled "[v1](https://github.com/oneleif/olWebsite-React/projects/1?card_filter_query=label%3Av1)". If an issue is in the **To do** column then it is ready for work.
 
-#### Beginners
+### Beginners
 
 If you're coming into this repository trying to learn more about React web development then we can point you towards some resources to help get your footing.
 
@@ -25,23 +25,31 @@ After you've gotten a handle (our at least an idea) on CSS, you should check out
 
 **First step** for starting any project should be standing the oneleif website front end for the first time. Follow [this link](https://github.com/oneleif/olWebsite-React/wiki/Standing-up-the-oneleif-Website-Application) to get the project stood up. 
 
-#### Experienced Devs
+### Experienced Devs
 
 We've set some code, styling, and formatting standards for the website that you should definitely check out. You can find all the information about there here: //link goes here
 
+## Road Map
 
-# Tools (see olwebsite-app/package.json)
-* React modules: 
-    * React-router, react-router-dom
-       * https://reacttraining.com/react-router/web/guides/quick-start
-    * react-icons
-       * https://react-icons.netlify.com/#/
-* CSS Preprocessor: Sass
-    * https://sass-lang.com/
-* Linting: Es-lint, prettier
-    * https://eslint.org/
-* Husky
-    * https://github.com/typicode/husky
-* Continuous Integration: Circle CI
-    * https://circleci.com/
-* Icons:  FontAwesome
+Our road map is a strategic plan where we lay out our goals to complete our project. We have no hard deadlines since this an open source project and all the work done is volunteered. You can find the current road map [here](https://github.com/oneleif/olWebsite/wiki/olWebsite-Roadmap).
+
+## Backend Wiki
+
+The wiki you are currently viewing is connected to the front end repository/project of the oneleif website. The other half of our project is contained in this repository: https://github.com/oneleif/olWebsite
+
+Both of our wiki's provide important information about our project and how to get involved. You will notice that our content is spread through out both so if you get lost go to either of the home views. 
+
+Here is the link to our backend wiki's home: https://github.com/oneleif/olWebsite-React/wiki
+
+## Collaboration Docs
+
+The [collaboration docs](https://github.com/oneleif/olWebsite-React/wiki/Collaboration-Docs) is a consolidation of all the great resources to help you contribute to our project. 
+
+The page currently contains coding/styling guidelines for the front end code base and a description of tools utilized by our project so you can learn what we use and why!
+
+## Meetings
+
+This page has all the information you need to know about oneleif website meetings. 
+
+Provided is the schedule for meetings which always take place in the #work voice-chat in our discord server. 
+You can also find meeting notes for past meetings and if you've missed one you can check out our youtube where we save all discussions.
