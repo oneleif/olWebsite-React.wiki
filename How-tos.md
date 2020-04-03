@@ -1,6 +1,6 @@
-A consolidated directory of common How to's for the oneleif website
+A consolidated directory of common How tos for the oneleif website
 
-Feel free to request more How to's or add your own.
+Feel free to request more How tos or add your own.
 
 ***
 
