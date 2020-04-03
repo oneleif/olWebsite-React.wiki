@@ -1,13 +1,13 @@
 **[Home](https://github.com/oneleif/olWebsite-React/wiki)**
 
-# Project Info
+## Project Info
 * [Website Roadmap](https://github.com/oneleif/olWebsite/wiki/olWebsite-Roadmap)
 * [Website Ideas/Brainstorming](https://github.com/oneleif/olWebsite/wiki/Website-Ideas-Brainstorming)
 * [oneleif vision copy](https://github.com/oneleif/olWebsite-React/wiki/oneleif-vision)
 * [olWebsite Backend Wiki](https://github.com/oneleif/olWebsite/wiki)
 * [Standing up the Application](https://github.com/oneleif/olWebsite-React/wiki/Standing-up-the-oneleif-Website-Application)
 
-# Project Style Guide
+## Project Style Guide
 * [Code Block Styling](https://github.com/oneleif/olWebsite-React/wiki/Code-Block-Styling)
 * [Code Documentation Block](https://github.com/oneleif/olWebsite-React/wiki/Code-Documentation-Block)
 * [Component Standards](https://github.com/oneleif/olWebsite-React/wiki/Component-Standards)
