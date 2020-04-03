@@ -3,7 +3,6 @@
 # Project Info
 * [Standing up the Application](https://github.com/oneleif/olWebsite-React/wiki/Standing-up-the-oneleif-Website-Application)
 * [Website Roadmap](https://github.com/oneleif/olWebsite/wiki/olWebsite-Roadmap)
-* [Website MVP](https://github.com/oneleif/olWebsite/wiki/oneleif-website-MVP)
 * [Website Ideas/Brainstorming](https://github.com/oneleif/olWebsite/wiki/Website-Ideas-Brainstorming)
 * [oneleif vision copy](https://github.com/oneleif/olWebsite-React/wiki/oneleif-vision)
 
