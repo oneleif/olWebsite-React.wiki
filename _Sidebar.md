@@ -9,14 +9,9 @@
 * [How Tos](https://github.com/oneleif/olWebsite-React/wiki/How-tos)
 
 ## Project Style Guide
-* [Code Block Styling](https://github.com/oneleif/olWebsite-React/wiki/Code-Block-Styling)
-* [Code Documentation Block](https://github.com/oneleif/olWebsite-React/wiki/Code-Documentation-Block)
 * [Component Standards](https://github.com/oneleif/olWebsite-React/wiki/Component-Standards)
 * [Git Standards](https://github.com/oneleif/olWebsite-React/wiki/Git-Standards)
-* [JavaScript Function Documentation](https://github.com/oneleif/olWebsite-React/wiki/JavaScript-Function-Documentation)
+
 * [Naming Conventions (HTML CSS JS)](https://github.com/oneleif/olWebsite-React/wiki/Naming-Conventions-(HTML-CSS-JS))
-* [React File Format](https://github.com/oneleif/olWebsite-React/wiki/React-file-format)
 * [React Testing Guidelines](https://github.com/oneleif/olWebsite-React/wiki/React-testing-guidelines)
-* [React Function Styling](https://github.com/oneleif/olWebsite-React/wiki/React-Function-Styling)
-* [File Naming Conventions](https://github.com/oneleif/olWebsite-React/wiki/File-Naming-Conventions)
 
