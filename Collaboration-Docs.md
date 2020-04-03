@@ -12,13 +12,13 @@ These are the rules/standards for making a PR and merging into our code base: [G
 
 ## Front end Code Standards/Guidelines
 
-You can find the standards laid out here: //link here//. 
+You can find the standards laid out [here](https://github.com/oneleif/olWebsite-React/wiki/Front-End-Code-Standards).
 
-Any of the standards can be brought up and reevaluated once you've submitted a proposal; you can find the steps to do that //here is link.
+Any of the standards can be brought up and reevaluated once you've submitted a proposal; you can find the steps to do that [here](https://github.com/oneleif/olWebsite-React/wiki/How-to-Propose-Coding-Standard).
 
 ## CSS Styling
 
-You can find the styling guidelines laid out here: //link here//. 
+You can find the styling guidelines laid out [here](https://github.com/oneleif/olWebsite-React/wiki/CSS-Styling-Guidelines)
 
 ***
 
