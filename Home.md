@@ -13,7 +13,7 @@ Currently we are working on version 1.0.0 (MVP) of our oneleif website. You can 
 
 #### Beginners
 
-If coming into this repository trying to learn more about React web development then we can point you towards some resources to help get your footing.
+If you're coming into this repository trying to learn more about React web development then we can point you towards some resources to help get your footing.
 
 The oneleif website is a generated create-react-app. It is a JavaScript project that utilizes the React Library; the [react website](https://reactjs.org/) is a great resource for getting started.
 
@@ -27,7 +27,7 @@ After you've gotten a handle (our at least an idea) on CSS, you should check out
 
 #### Experienced Devs
 
-We've set some code, styling, and formatting standards for the website that you should definitely check out. Can find all the information about there here: //link goes here
+We've set some code, styling, and formatting standards for the website that you should definitely check out. You can find all the information about there here: //link goes here
 
 
 # Tools (see olwebsite-app/package.json)
