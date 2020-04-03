@@ -7,9 +7,6 @@
 * [Meeting Notes](https://github.com/oneleif/olWebsite/wiki/oneleif-Website-Meeting-Notes)
 * [FAQs](https://github.com/oneleif/olWebsite-React/wiki/FAQs)
 * [How Tos](https://github.com/oneleif/olWebsite-React/wiki/How-tos)
-* [Website Ideas/Brainstorming](https://github.com/oneleif/olWebsite/wiki/Website-Ideas-Brainstorming)
-* [oneleif vision copy](https://github.com/oneleif/olWebsite-React/wiki/oneleif-vision)
-* [Standing up the Application](https://github.com/oneleif/olWebsite-React/wiki/Standing-up-the-oneleif-Website-Application)
 
 ## Project Style Guide
 * [Code Block Styling](https://github.com/oneleif/olWebsite-React/wiki/Code-Block-Styling)
