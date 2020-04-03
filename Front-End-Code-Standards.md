@@ -16,7 +16,8 @@ If you have any questions feel free to reach out in the #oneleif-website channel
 * [React File Format](#react-file-format)
 * [React Function Styling](#react-function-styling)
 * [File Naming Conventions](#file-naming-conventions)
-
+  * [React Component File Naming](#react-component-file-naming)
+  * [Javascript File Naming](#javascript-file-naming)
 ***
 
 ## Code Block Styling
@@ -196,7 +197,7 @@ function exampleFunction() {
 
 ## File Naming Conventions
 
-### React Component File naming:
+### React Component File Naming:
 *    Should be contained in Folders that are in PascalCase
 *    Should have .jsx extenstion on files that contain React/JSX
 *    Should be written in PascalCase
@@ -207,7 +208,7 @@ Example:
 
 **Reason: These are the most common naming conventions when it comes to react**
 
-### Javascript File naming:
+### Javascript File Naming:
 *    Should be contained in Folders that are in kebab-case
 *    Should have .js extenstion on files that contain strictly Javascript
 *    Should be written in kebab-case
