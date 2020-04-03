@@ -6,19 +6,13 @@ This is a consolidation of the information you'll need when contributing the ope
 
 As a front end open source team we got together and discussed the desired guidelines for how our code should look and how we should be implementing our code.  
 
-## Git Standards
-
-These are the rules/standards for making a PR and merging into our code base: [Git standards](https://github.com/oneleif/olWebsite-React/wiki/Git-Standards)
-
-## Front end Code Standards/Guidelines
-
-You can find the standards laid out [here](https://github.com/oneleif/olWebsite-React/wiki/Front-End-Code-Standards).
-
 Any of the standards can be brought up and reevaluated once you've submitted a proposal; you can find the steps to do that [here](https://github.com/oneleif/olWebsite-React/wiki/How-to-Propose-Coding-Standard).
 
-## CSS Styling
 
-You can find the styling guidelines laid out [here](https://github.com/oneleif/olWebsite-React/wiki/CSS-Styling-Guidelines)
+* [Git standards](https://github.com/oneleif/olWebsite-React/wiki/Git-Standards)
+* [Front End Code Standards](https://github.com/oneleif/olWebsite-React/wiki/Front-End-Code-Standards)
+* [CSS Styling Guide](https://github.com/oneleif/olWebsite-React/wiki/CSS-Styling-Guidelines)
+* [Front End Test Guide](https://github.com/oneleif/olWebsite-React/wiki/Front-End-Test-Guidelines)
 
 ***
 
