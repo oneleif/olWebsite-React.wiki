@@ -9,7 +9,7 @@ If you have any questions feel free to email us at: oneleifdev@gmail.com or thro
 
 ## How to Contribute
 
-Currently we are working on version 1.0.0 (MVP) of our oneleif website. You can find open issues on our [current project board](https://github.com/oneleif/olWebsite-React/projects/1). Issues created for version 1.0.0 specifically will be labeled "v1". If an issue is in the **To do** column then it is ready for work.
+Currently we are working on version 1.0.0 (MVP) of our oneleif website. You can find open issues on our [current project board](https://github.com/oneleif/olWebsite-React/projects/1). Issues created for version 1.0.0 specifically will be labeled "[v1](https://github.com/oneleif/olWebsite-React/projects/1?card_filter_query=label%3Av1)". If an issue is in the **To do** column then it is ready for work.
 
 #### Beginners
 
