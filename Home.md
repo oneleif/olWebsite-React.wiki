@@ -52,4 +52,4 @@ The page currently contains coding/styling guidelines for the front end code bas
 The [meetings](https://github.com/oneleif/olWebsite/wiki/oneleif-Website-Meeting-Notes) page has all the information you need to know about oneleif website meetings. 
 
 Provided is the schedule for meetings which always take place in the #work voice-chat in our discord server. 
-You can also find meeting notes for past meetings and if you've missed one you can check out our youtube where we save all discussions.
+You can also find meeting notes for past meetings and if you've missed one you can check out our [youtube](https://www.youtube.com/channel/UC3HN0jID38K0Vb_WChvgQmA) where we save all discussions.
