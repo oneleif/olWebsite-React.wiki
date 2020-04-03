@@ -7,7 +7,3 @@
 * [Meeting Notes](https://github.com/oneleif/olWebsite/wiki/oneleif-Website-Meeting-Notes)
 * [FAQs](https://github.com/oneleif/olWebsite-React/wiki/FAQs)
 * [How Tos](https://github.com/oneleif/olWebsite-React/wiki/How-tos)
-
-## Project Style Guide
-* [React Testing Guidelines](https://github.com/oneleif/olWebsite-React/wiki/React-testing-guidelines)
-
