@@ -6,6 +6,10 @@ This is a consolidation of the information you'll need when contributing the ope
 
 As a front end open source team we got together and discussed the desired guidelines for how our code should look and how we should be implementing our code.  
 
+## Git Standards
+
+These are the rules/standards for making a PR and merging into our code base: [Git standards](https://github.com/oneleif/olWebsite-React/wiki/Git-Standards)
+
 ## Front end Code Standards/Guidelines
 
 You can find the standards laid out here: //link here//. 
