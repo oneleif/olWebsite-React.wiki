@@ -34,7 +34,7 @@ Tools that are used directly by our website, which is a generated CRA (Create Re
     * https://circleci.com/
 * Icons:  FontAwesome
 
-Feel free to make a proposal for new or better tools; you can find the steps to do that //here is link.
+Feel free to make a proposal for new or better tools; you can find the steps to do that [here](https://github.com/oneleif/olWebsite-React/wiki/How-to-Propose-Project-Tool).
 
 ***
 
