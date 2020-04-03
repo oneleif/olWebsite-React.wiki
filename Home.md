@@ -27,7 +27,7 @@ After you've gotten a handle (our at least an idea) on CSS, you should check out
 
 ### Experienced Devs
 
-We've set some code, styling, and formatting standards for the website that you should definitely check out. You can find all the information about there here: //link goes here
+We've set some code, styling, and formatting standards for the website that you should definitely check out. You can find all the information about there here: [Collaboration Docs](https://github.com/oneleif/olWebsite-React/wiki/Collaboration-Docs)
 
 ## Road Map
 
