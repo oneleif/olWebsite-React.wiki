@@ -8,6 +8,17 @@ If you have any questions feel free to reach out in the #oneleif-website channel
 
 ***
 
+## Table of Contents
+* [Code Block Styling](#code-block-styling)
+* [Code Documentation Block](#code-documentation-block)
+* [JavaScript Documentation](#javascript-documentation)
+* [Variable Naming Convention](#variable-naming-convention)
+* [React File Format](#react-file-format)
+* [React Function Styling](#react-function-styling)
+* [File Naming Conventions](#file-naming-conventions)
+
+***
+
 ## Code Block Styling
 
 When writing if/else or other block statements
@@ -122,7 +133,7 @@ Above each state
 *    functions under useEffects
 *    render at the bottom of the page
 
-## Example:
+#### Example:
 
 ```
 import React, { useState, useEffect } from "react";
