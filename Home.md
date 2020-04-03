@@ -17,7 +17,7 @@ If you're coming into this repository trying to learn more about React web devel
 
 The oneleif website is a generated create-react-app. It is a JavaScript project that utilizes the React Library; the [react website](https://reactjs.org/) is a great resource for getting started.
 
-Even if you've never touched any front end code there should be some issues that you are able to pick up, these will be labeled **good first issue**. Make sure to check out some JavaScript and CSS tutorials; W3 Schools is a great resource to get started:
+Even if you've never touched any front end code there should be some issues that you are able to pick up, these will be labeled **[good first issue](https://github.com/oneleif/olWebsite-React/projects/1?card_filter_query=label%3Av1+label%3A%22good+first+issue%22)**. Make sure to check out some JavaScript and CSS tutorials; W3 Schools is a great resource to get started:
 * https://www.w3schools.com/js/
 * https://www.w3schools.com/css/
 
