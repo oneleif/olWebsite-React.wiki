@@ -9,7 +9,6 @@
 * [How Tos](https://github.com/oneleif/olWebsite-React/wiki/How-tos)
 
 ## Project Style Guide
-* [Component Standards](https://github.com/oneleif/olWebsite-React/wiki/Component-Standards)
 * [Naming Conventions (HTML CSS JS)](https://github.com/oneleif/olWebsite-React/wiki/Naming-Conventions-(HTML-CSS-JS))
 * [React Testing Guidelines](https://github.com/oneleif/olWebsite-React/wiki/React-testing-guidelines)
 
