@@ -2,13 +2,18 @@ This is a consolidation of the information you'll need when contributing the ope
 
 ***
 
+## Table of Contents
+* [Standards/Guidelines](#standardsguidelines)
+* [Tools](#tools)
+* [Brainstorming](#brainstorming)
+
+***
+
 # Standards/Guidelines
 
 As a front end open source team we got together and discussed the desired guidelines for how our code should look and how we should be implementing our code.  
 
 Any of the standards can be brought up and reevaluated once you've submitted a proposal; you can find the steps to do that [here](https://github.com/oneleif/olWebsite-React/wiki/How-to-Propose-Coding-Standard).
-
-
 * [Git standards](https://github.com/oneleif/olWebsite-React/wiki/Git-Standards)
 * [Front End Code Standards](https://github.com/oneleif/olWebsite-React/wiki/Front-End-Code-Standards)
 * [CSS Styling Guide](https://github.com/oneleif/olWebsite-React/wiki/CSS-Styling-Guidelines)
