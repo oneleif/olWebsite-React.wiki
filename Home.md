@@ -6,6 +6,8 @@ If you have any questions feel free to email us at: oneleifdev@gmail.com or thro
 
 [![](https://img.shields.io/badge/oneleif-Discord-7284be.svg)](https://discord.gg/tv9UdJK)
 
+### If you are ready to start working on the project, message one of the community moderators in discord, and we will add you to the team in GitHub so you can assign and move tickets!
+
 ***	
 
 ## Table of Contents	
