@@ -79,12 +79,13 @@ export default function ExampleComponent() {
 
 ## JavaScript Documentation
 
+https://jsdoc.app/tags-returns.html
+
 Above each function
 
 ```
 /**
 * Description of function goes here
-*
 * @param {<Type of Param>} <Name of Param> - <Description of Param>
 * @returns {<Type of Returns>} <Name of Returns> - <Description of Returns>
 */
