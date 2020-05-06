@@ -37,6 +37,7 @@ Tools that are used directly by our website, which is a generated CRA (Create Re
     * https://github.com/typicode/husky
 * Continuous Integration: Circle CI
     * https://circleci.com/
+    * [![CircleCI](https://circleci.com/gh/oneleif/olWebsite-React.svg?style=svg)](https://circleci.com/gh/circleci/oneleif/olWebsite-React)
 * Icons:  FontAwesome
 
 Feel free to make a proposal for new or better tools; you can find the steps to do that [here](https://github.com/oneleif/olWebsite-React/wiki/How-to-Propose-Project-Tool).
