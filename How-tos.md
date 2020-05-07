@@ -6,6 +6,6 @@ Feel free to request more How tos or add your own.
 
 * [Standing up the Front End oneleif Website](https://github.com/oneleif/olWebsite-React/wiki/Standing-up-the-oneleif-Website-Application)
 
-* Reporting a bug
+* [Reporting a bug](https://github.com/oneleif/olWebsite-React/wiki/Report-A-Bug)
 
 * Proposing a standard
