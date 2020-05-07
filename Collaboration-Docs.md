@@ -3,9 +3,16 @@ This is a consolidation of the information you'll need when contributing the ope
 ***
 
 ## Table of Contents
+* [Environments](#environments)
 * [Standards/Guidelines](#standardsguidelines)
 * [Tools](#tools)
 * [Brainstorming](#brainstorming)
+
+***
+
+# Environments
+
+Currently the oneleif website has two environments. You can find all the information you need about our environments [here](https://github.com/oneleif/olWebsite-React/wiki/oneleif-Website-Environments)
 
 ***
 
