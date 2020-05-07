@@ -11,6 +11,7 @@ If you have any questions feel free to reach out in the #oneleif-website channel
 ## Table of Contents
 * [Mobile First Design](#mobile-first-design)
 * [Design System](#design-system)
+  * [Typography](#typography)
   * [Breakpoints](#breakpoints)
 * [HTML Naming Conventions](#html-naming-conventions)
   * [IDs](#naming-style-of-ids)
@@ -33,6 +34,12 @@ If you have any questions feel free to reach out to the oneleif website dev team
 * https://www.justinmind.com/blog/complete-guide-to-mobile-first-design/
 
 ## Design System
+
+### Typography
+
+The fonts and sizes have already been determined by our design system. We store the variables for our font sizes and styles is stored in the [_font.scss](https://github.com/oneleif/olWebsite-React/blob/develop-v1/src/style-sheets/modules/_font.scss) file of our repo.
+
+You can find all the info about our Typography [here](https://github.com/oneleif/olWebsite-React/wiki/Typography)
 
 ### Breakpoints
 
