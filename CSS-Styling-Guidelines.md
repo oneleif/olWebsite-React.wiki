@@ -10,6 +10,8 @@ If you have any questions feel free to reach out in the #oneleif-website channel
 
 ## Table of Contents
 * [Mobile First Design](#mobile-first-design)
+* [Design System](#design-system)
+  * [Breakpoints](#breakpoints)
 * [HTML Naming Conventions](#html-naming-conventions)
   * [IDs](#naming-style-of-ids)
 * [CSS Naming Conventions](#css-naming-conventions)
@@ -29,6 +31,34 @@ When writing CSS for Mobile First Design you need to have the base CSS be writte
 If you have any questions feel free to reach out to the oneleif website dev team in the **#oneleif-website** channel on discord and check out these great resources about the Mobile-First ideology:
 * https://zellwk.com/blog/how-to-write-mobile-first-css/
 * https://www.justinmind.com/blog/complete-guide-to-mobile-first-design/
+
+## Design System
+
+### Breakpoints
+
+Breakpoints are set as **min-width**. See [Mobile First Design](#mobile-first-design) for reasoning. 
+
+These breakpoints are stored as variables in the [_screens.scss](https://github.com/oneleif/olWebsite-React/blob/develop-v1/src/style-sheets/responsive/_screens.scss) file in our react project.
+
+**xs - 0 px**
+
+- Smaller mobile devices and portrait phones
+
+**sm - 600px**
+
+- Modern mobile devices
+
+**md - 960px**
+
+- Mobile landscape & tablet devices
+
+**lg - 1280px**
+
+- Desktop
+
+**xl - 1920px**
+
+- High res desktop & TVs
 
 ## HTML Naming Conventions
 
