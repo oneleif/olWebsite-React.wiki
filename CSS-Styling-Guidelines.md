@@ -60,6 +60,18 @@ These breakpoints are stored as variables in the [_screens.scss](https://github.
 
 - High res desktop & TVs
 
+**Example:**
+
+```
+@include small('up') {
+    <css-rule> {
+        ...
+    }
+}
+```
+
+This is an example of a media query using the small breakpoint variable with the min-width constraint. The css-rule would take effect when the width of the screen is at 600px and above.
+
 ## HTML Naming Conventions
 
 #### Naming Style of ids
